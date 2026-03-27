@@ -1,0 +1,95 @@
+body {
+  background: #0b1726;
+  color: #fff;
+  font-family: Arial;
+  margin: 0;
+}
+
+header {
+  background: #102542;
+  padding: 16px;
+  font-size: 22px;
+  text-align: center;
+  border-bottom: 2px solid #1f3b63;
+}
+
+nav {
+  display: flex;
+  background: #102542;
+  border-bottom: 2px solid #1f3b63;
+}
+
+nav button {
+  flex: 1;
+  padding: 12px;
+  background: #102542;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+nav button.active {
+  background: #1f3b63;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+}
+
+.tab { display: none; }
+.tab.active { display: block; }
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: #1f3b63;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #2f4f7f;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.badge {
+  background: #2f4f7f;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 10px;
+}
+
+.btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-primary { background: #00b894; }
+.btn-secondary { background: #fdcb6e; }
+
+.info-box {
+  background: #102542;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #1f3b63;
+  margin-bottom: 12px;
+}
+
+.form input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #2f4f7f;
+  background: #0b1726;
+  color: #fff;
+}

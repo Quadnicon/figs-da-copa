@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Figurinhas da Copa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Figurinhas da Copa</h1>
+</header>
+
+<nav>
+  <button data-tab="loja" class="active">Loja</button>
+  <button data-tab="index">Index</button>
+  <button data-tab="colecao">Coleção</button>
+  <button data-tab="trocas">Trocas</button>
+  <button data-tab="adicionar">Adicionar Carta</button>
+</nav>
+
+<main>
+
+  <!-- LOJA -->
+  <section id="loja" class="tab active">
+    <h2>Loja de Pacotes</h2>
+    <div id="loja-container"></div>
+  </section>
+
+  <!-- INDEX -->
+  <section id="index" class="tab">
+    <h2>Index de Cartas</h2>
+    <div id="index-cards" class="cards-grid"></div>
+  </section>
+
+  <!-- COLEÇÃO -->
+  <section id="colecao" class="tab">
+    <h2>Minha Coleção</h2>
+    <div id="collection-summary" class="info-box"></div>
+    <div id="collection-cards" class="cards-grid"></div>
+  </section>
+
+  <!-- TROCAS -->
+  <section id="trocas" class="tab">
+    <h2>Propostas de Troca</h2>
+    <div id="trocas-container"></div>
+  </section>
+
+  <!-- ADICIONAR CARTA -->
+  <section id="adicionar" class="tab">
+    <h2>Adicionar Carta Manualmente</h2>
+
+    <div class="form">
+      <input id="add-nome" placeholder="Nome da carta">
+      <input id="add-img" placeholder="URL da imagem">
+      <input id="add-estado" placeholder="Estado (Nova, Usada...)">
+      <input id="add-raridade" placeholder="Raridade">
+      <input id="add-pais" placeholder="País / Jogador">
+
+      <button onclick="addManualCard()" class="btn btn-primary">Adicionar</button>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/storage.js"></script>
+<script src="js/indexCards.js"></script>
+<script src="js/loja.js"></script>
+<script src="js/colecao.js"></script>
+<script src="js/trocas.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

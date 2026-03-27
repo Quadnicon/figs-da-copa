@@ -1,0 +1,644 @@
+[
+  {
+    "id": 1,
+    "numero": "00",
+    "nome": "Logo FIFA World Cup Qatar 2022",
+    "pais": "Especial",
+    "raridade": "Especial",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/5/5c/2022_FIFA_World_Cup.svg"
+  },
+  {
+    "id": 2,
+    "numero": "01",
+    "nome": "Mascote La'eeb",
+    "pais": "Especial",
+    "raridade": "Especial",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/7/70/La%27eeb.png"
+  },
+  {
+    "id": 3,
+    "numero": "02",
+    "nome": "Troféu da Copa do Mundo",
+    "pais": "Especial",
+    "raridade": "Lendária",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5c/FIFA_World_Cup_Trophy_2018.jpg"
+  },
+  {
+    "id": 4,
+    "numero": "03",
+    "nome": "Bola Oficial Al Rihla",
+    "pais": "Especial",
+    "raridade": "Rara",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Al_Rihla_2022_World_Cup_ball.jpg"
+  },
+  {
+    "id": 5,
+    "numero": "04",
+    "nome": "Estádio Lusail",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Lusail_Iconic_Stadium_2022.jpg"
+  },
+  {
+    "id": 6,
+    "numero": "05",
+    "nome": "Estádio Al Bayt",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Al_Bayt_Stadium_2021.jpg"
+  },
+  {
+    "id": 7,
+    "numero": "06",
+    "nome": "Estádio 974",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Stadium_974_2021.jpg"
+  },
+  {
+    "id": 8,
+    "numero": "07",
+    "nome": "Estádio Al Thumama",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Al_Thumama_Stadium_2021.jpg"
+  },
+  {
+    "id": 9,
+    "numero": "08",
+    "nome": "Estádio Ahmad bin Ali",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ahmad_bin_Ali_Stadium_2020.jpg"
+  },
+  {
+    "id": 10,
+    "numero": "09",
+    "nome": "Estádio Khalifa International",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Khalifa_International_Stadium_2017.jpg"
+  },
+  {
+    "id": 11,
+    "numero": "10",
+    "nome": "Estádio Education City",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Education_City_Stadium_2020.jpg"
+  },
+  {
+    "id": 12,
+    "numero": "11",
+    "nome": "Estádio Al Janoub",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Al_Janoub_Stadium_2020.jpg"
+  },
+  {
+    "id": 13,
+    "numero": "12",
+    "nome": "Mapa do Qatar",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/65/Qatar_on_the_globe_%28Qatar_centered%29.svg"
+  },
+  {
+    "id": 14,
+    "numero": "13",
+    "nome": "Poster Oficial da Copa 2022",
+    "pais": "Especial",
+    "raridade": "Rara",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/4/4e/2022_FIFA_World_Cup_official_poster.jpg"
+  },
+  {
+    "id": 15,
+    "numero": "14",
+    "nome": "Seleções Participantes",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8c/2022_FIFA_World_Cup_participants_map.svg"
+  },
+  {
+    "id": 16,
+    "numero": "15",
+    "nome": "Logo da Panini",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Panini_logo.svg"
+  },
+  {
+    "id": 17,
+    "numero": "16",
+    "nome": "Bandeira do Qatar",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/65/Flag_of_Qatar.svg"
+  },
+  {
+    "id": 18,
+    "numero": "17",
+    "nome": "Bandeira da FIFA",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d6/FIFA_Flag.svg"
+  },
+  {
+    "id": 19,
+    "numero": "18",
+    "nome": "Fair Play FIFA",
+    "pais": "Especial",
+    "raridade": "Comum",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3e/FIFA_Fair_Play_logo.svg"
+  },
+  {
+    "id": 20,
+    "numero": "19",
+    "nome": "Bola Histórica da Copa",
+    "pais": "Especial",
+    "raridade": "Rara",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3c/FIFA_World_Cup_balls.jpg"
+  }
+
+{
+  "id": 21,
+  "numero": "QAT 1",
+  "nome": "Escudo do Qatar",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/65/Qatar_FA_logo.svg"
+},
+{
+  "id": 22,
+  "numero": "QAT 2",
+  "nome": "Seleção do Qatar",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Qatar_national_football_team_2022.jpg"
+},
+{
+  "id": 23,
+  "numero": "QAT 3",
+  "nome": "Saad Al Sheeb",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Saad_Al_Sheeb_2019.jpg"
+},
+{
+  "id": 24,
+  "numero": "QAT 4",
+  "nome": "Pedro Miguel",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pedro_Miguel_2018.jpg"
+},
+{
+  "id": 25,
+  "numero": "QAT 5",
+  "nome": "Boualem Khoukhi",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Boualem_Khoukhi_2019.jpg"
+},
+{
+  "id": 26,
+  "numero": "QAT 6",
+  "nome": "Bassam Al-Rawi",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bassam_Al-Rawi_2019.jpg"
+},
+{
+  "id": 27,
+  "numero": "QAT 7",
+  "nome": "Abdelkarim Hassan",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Abdelkarim_Hassan_2019.jpg"
+},
+{
+  "id": 28,
+  "numero": "QAT 8",
+  "nome": "Karim Boudiaf",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Karim_Boudiaf_2019.jpg"
+},
+{
+  "id": 29,
+  "numero": "QAT 9",
+  "nome": "Assim Madibo",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Assim_Madibo_2019.jpg"
+},
+{
+  "id": 30,
+  "numero": "QAT 10",
+  "nome": "Hassan Al-Haydos",
+  "pais": "Qatar",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Hassan_Al-Haydos_2019.jpg"
+},
+{
+  "id": 31,
+  "numero": "QAT 11",
+  "nome": "Akram Afif",
+  "pais": "Qatar",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Akram_Afif_2019.jpg"
+},
+{
+  "id": 32,
+  "numero": "QAT 12",
+  "nome": "Almoez Ali",
+  "pais": "Qatar",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Almoez_Ali_2019.jpg"
+},
+{
+  "id": 33,
+  "numero": "QAT 13",
+  "nome": "Mohammed Waad",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mohammed_Waad_2021.jpg"
+},
+{
+  "id": 34,
+  "numero": "QAT 14",
+  "nome": "Tarek Salman",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Tarek_Salman_2019.jpg"
+},
+{
+  "id": 35,
+  "numero": "QAT 15",
+  "nome": "Ismaeel Mohammad",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ismaeel_Mohammad_2019.jpg"
+},
+{
+  "id": 36,
+  "numero": "QAT 16",
+  "nome": "Jassem Gaber",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Jassem_Gaber_2021.jpg"
+},
+{
+  "id": 37,
+  "numero": "QAT 17",
+  "nome": "Mohammed Muntari",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mohammed_Muntari_2019.jpg"
+},
+{
+  "id": 38,
+  "numero": "QAT 18",
+  "nome": "Ahmed Alaaeldin",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ahmed_Alaaeldin_2019.jpg"
+},
+{
+  "id": 39,
+  "numero": "QAT 19",
+  "nome": "Yusuf Abdurisag",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Yusuf_Abdurisag_2021.jpg"
+},
+{
+  "id": 40,
+  "numero": "QAT 20",
+  "nome": "Mostafa Meshaal",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mostafa_Meshaal_2021.jpg"
+},
+{
+  "id": 41,
+  "numero": "QAT 21",
+  "nome": "Khalid Muneer",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Khalid_Muneer_2021.jpg"
+},
+{
+  "id": 42,
+  "numero": "QAT 22",
+  "nome": "Meshaal Barsham",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Meshaal_Barsham_2021.jpg"
+},
+{
+  "id": 43,
+  "numero": "QAT 23",
+  "nome": "Homam Ahmed",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Homam_Ahmed_2021.jpg"
+},
+{
+  "id": 44,
+  "numero": "QAT 24",
+  "nome": "Salem Al-Hajri",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Salem_Al-Hajri_2019.jpg"
+},
+{
+  "id": 45,
+  "numero": "QAT 25",
+  "nome": "Abdullah Al-Ahrak",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Abdullah_Al-Ahrak_2019.jpg"
+},
+{
+  "id": 46,
+  "numero": "QAT 26",
+  "nome": "Nasser Al-Dosari",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Nasser_Al-Dosari_2021.jpg"
+},
+{
+  "id": 47,
+  "numero": "QAT 27",
+  "nome": "Jassem Al-Hail",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jassem_Al-Hail_2019.jpg"
+},
+{
+  "id": 48,
+  "numero": "QAT 28",
+  "nome": "Khalid Al-Balooshi",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Khalid_Al-Balooshi_2021.jpg"
+},
+{
+  "id": 49,
+  "numero": "QAT 29",
+  "nome": "Ahmed Fathy",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ahmed_Fathy_2021.jpg"
+},
+{
+  "id": 50,
+  "numero": "QAT 30",
+  "nome": "Mohammed Al-Bakri",
+  "pais": "Qatar",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Mohammed_Al-Bakri_2021.jpg"
+}
+
+{
+  "id": 51,
+  "numero": "ECU 1",
+  "nome": "Escudo do Equador",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/en/e/e8/Ecuador_national_football_team_logo.svg"
+},
+{
+  "id": 52,
+  "numero": "ECU 2",
+  "nome": "Seleção do Equador",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ecuador_national_football_team_2022.jpg"
+},
+{
+  "id": 53,
+  "numero": "ECU 3",
+  "nome": "Hernán Galíndez",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Hernan_Galindez_2022.jpg"
+},
+{
+  "id": 54,
+  "numero": "ECU 4",
+  "nome": "Piero Hincapié",
+  "pais": "Equador",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Piero_Hincapie_2022.jpg"
+},
+{
+  "id": 55,
+  "numero": "ECU 5",
+  "nome": "Félix Torres",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Felix_Torres_2021.jpg"
+},
+{
+  "id": 56,
+  "numero": "ECU 6",
+  "nome": "Pervis Estupiñán",
+  "pais": "Equador",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Pervis_Estupinan_2021.jpg"
+},
+{
+  "id": 57,
+  "numero": "ECU 7",
+  "nome": "Ángelo Preciado",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Angelo_Preciado_2021.jpg"
+},
+{
+  "id": 58,
+  "numero": "ECU 8",
+  "nome": "Carlos Gruezo",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Carlos_Gruezo_2021.jpg"
+},
+{
+  "id": 59,
+  "numero": "ECU 9",
+  "nome": "Moisés Caicedo",
+  "pais": "Equador",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Moises_Caicedo_2022.jpg"
+},
+{
+  "id": 60,
+  "numero": "ECU 10",
+  "nome": "Jhegson Méndez",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jhegson_Mendez_2021.jpg"
+},
+{
+  "id": 61,
+  "numero": "ECU 11",
+  "nome": "Gonzalo Plata",
+  "pais": "Equador",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Gonzalo_Plata_2021.jpg"
+},
+{
+  "id": 62,
+  "numero": "ECU 12",
+  "nome": "Romario Ibarra",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Romario_Ibarra_2018.jpg"
+},
+{
+  "id": 63,
+  "numero": "ECU 13",
+  "nome": "Michael Estrada",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Michael_Estrada_2021.jpg"
+},
+{
+  "id": 64,
+  "numero": "ECU 14",
+  "nome": "Enner Valencia",
+  "pais": "Equador",
+  "raridade": "Lendária",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Enner_Valencia_2018.jpg"
+},
+{
+  "id": 65,
+  "numero": "ECU 15",
+  "nome": "Jeremy Sarmiento",
+  "pais": "Equador",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Jeremy_Sarmiento_2021.jpg"
+},
+{
+  "id": 66,
+  "numero": "ECU 16",
+  "nome": "Robert Arboleda",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Robert_Arboleda_2017.jpg"
+},
+{
+  "id": 67,
+  "numero": "ECU 17",
+  "nome": "Xavier Arreaga",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Xavier_Arreaga_2019.jpg"
+},
+{
+  "id": 68,
+  "numero": "ECU 18",
+  "nome": "Diego Palacios",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Diego_Palacios_2021.jpg"
+},
+{
+  "id": 69,
+  "numero": "ECU 19",
+  "nome": "Alan Franco",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Alan_Franco_2021.jpg"
+},
+{
+  "id": 70,
+  "numero": "ECU 20",
+  "nome": "Ayrton Preciado",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ayrton_Preciado_2018.jpg"
+},
+{
+  "id": 71,
+  "numero": "ECU 21",
+  "nome": "José Cifuentes",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Jose_Cifuentes_2021.jpg"
+},
+{
+  "id": 72,
+  "numero": "ECU 22",
+  "nome": "Kevin Rodríguez",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Kevin_Rodriguez_2022.jpg"
+},
+{
+  "id": 73,
+  "numero": "ECU 23",
+  "nome": "Jackson Porozo",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jackson_Porozo_2021.jpg"
+},
+{
+  "id": 74,
+  "numero": "ECU 24",
+  "nome": "Moises Ramirez",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Moises_Ramirez_2021.jpg"
+},
+{
+  "id": 75,
+  "numero": "ECU 25",
+  "nome": "Djorkaeff Reasco",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Djorkaeff_Reasco_2021.jpg"
+},
+{
+  "id": 76,
+  "numero": "ECU 26",
+  "nome": "William Pacho",
+  "pais": "Equador",
+  "raridade": "Rara",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2d/William_Pacho_2022.jpg"
+},
+{
+  "id": 77,
+  "numero": "ECU 27",
+  "nome": "Joao Ortiz",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Joao_Ortiz_2021.jpg"
+},
+{
+  "id": 78,
+  "numero": "ECU 28",
+  "nome": "Marco Angulo",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Marco_Angulo_2022.jpg"
+},
+{
+  "id": 79,
+  "numero": "ECU 29",
+  "nome": "Anthony Valencia",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Anthony_Valencia_2022.jpg"
+},
+{
+  "id": 80,
+  "numero": "ECU 30",
+  "nome": "Nilson Angulo",
+  "pais": "Equador",
+  "raridade": "Comum",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nilson_Angulo_2022.jpg"
+}
+]
